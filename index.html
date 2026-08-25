@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Luna Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <div class="brand">
+      <span>✦</span>
+      <div>
+        <small>WELCOME TO</small>
+        <h2>Luna Calendar</h2>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button onclick="today()">Today</button>
+      <button onclick="dark()">☾</button>
+    </div>
+  </header>
+
+  <main class="calendar-card">
+
+    <div class="calendar-head">
+      <div>
+        <p>MY SCHEDULE</p>
+        <h1 id="title"></h1>
+      </div>
+
+      <div class="arrows">
+        <button onclick="change(-1)">←</button>
+        <button onclick="change(1)">→</button>
+      </div>
+    </div>
+
+    <div class="week">
+      <span>Sun</span><span>Mon</span><span>Tue</span>
+      <span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+    </div>
+
+    <div id="calendar"></div>
+
+  </main>
+
+  <section class="bottom">
+    <div>
+      <small>PLAN YOUR DAYS</small>
+      <h2>Make every day beautiful ✨</h2>
+    </div>
+
+    <button class="add" onclick="addEvent()">＋ Add Event</button>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
